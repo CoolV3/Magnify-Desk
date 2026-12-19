@@ -30,6 +30,7 @@ document.onkeydown = function (event) {
             stage.classList.add("open-" + candy.id);
         } else {
             candy.classList.remove("big")
+            stage.classList.remove("open-" + candy.id);
         }
     }
 
