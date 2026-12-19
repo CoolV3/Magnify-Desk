@@ -20,7 +20,6 @@ document.onkeydown = function (event) {
     if (x > 600) x = 600;
     if (y < 0) y = 0;
     if (y > 300) y = 300;
-
     glass.style.left = x + "px";
     glass.style.top = y + "px";
 
@@ -28,6 +27,7 @@ document.onkeydown = function (event) {
         if (candy.offsetLeft === x && candy.offsetTop === y) {
             candy.classList.add("big")
             stage.classList.add("open-" + candy.id);
+            new Audio("drawersound.mp3").play()
         } else {
             candy.classList.remove("big")
             stage.classList.remove("open-" + candy.id);
